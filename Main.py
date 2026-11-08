@@ -482,7 +482,7 @@ def main() -> None:
         raise RuntimeError("Set DISCORD_TOKEN in Railway Variables.")
     intents = discord.Intents.default()
     intents.message_content = True
-    bot = PullbackBot(command_prefix="-", intents=intents)
+    bot = PullbackBot(command_prefix="-", intents=intents, help_command=None)
     bot.run(token)
 
 
